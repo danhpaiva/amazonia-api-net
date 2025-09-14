@@ -1,0 +1,6 @@
+@AmazoniaApi_HostAddress = http://localhost:5121
+
+GET {{AmazoniaApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
